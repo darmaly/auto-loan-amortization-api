@@ -1,0 +1,11 @@
+# Agent directories
+.claude/
+.codex/
+
+# Planning directories
+.planning/
+CLAUDE.md
+
+# Build output (full VisualStudio gitignore lands in Plan 01-02)
+bin/
+obj/
